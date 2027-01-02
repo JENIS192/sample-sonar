@@ -1,0 +1,13 @@
+{
+  "name": "sample-sonar",
+  "version": "1.0.0",
+  "description": "Simple Node.js DevOps CI/CD application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
